@@ -7,11 +7,11 @@ Coleta todos os dias a cotação do **Dólar**, do **Euro** e do **Bitcoin** em 
 <!-- COTACOES:INICIO -->
 | Moeda | Cotação | 1 dia | 7 dias | 30 dias |
 |---|---:|---:|---:|---:|
-| Dólar (USD) | R$ 5,7373 | 🟢 ▲ 0,44% | 🟢 ▲ 0,59% | 🟢 ▲ 3,25% |
-| Euro (EUR) | R$ 6,2078 | 🟢 ▲ 0,12% | 🟢 ▲ 0,77% | 🟢 ▲ 0,41% |
-| Bitcoin (BTC) | R$ 273.309 | 🔴 ▼ 1,71% | 🔴 ▼ 3,19% | 🔴 ▼ 25,60% |
+| Dólar (USD) | R$ 5,7655 | 🟢 ▲ 0,49% | 🟢 ▲ 1,37% | 🟢 ▲ 1,80% |
+| Euro (EUR) | R$ 6,2002 | 🔴 ▼ 0,12% | 🟢 ▲ 0,33% | 🔴 ▼ 0,95% |
+| Bitcoin (BTC) | R$ 263.827 | 🔴 ▼ 3,47% | 🔴 ▼ 1,74% | 🔴 ▼ 28,51% |
 
-<sub>Última atualização: 14/12/2026 · Fontes: Banco Central Europeu (via Frankfurter) e Coinbase</sub>
+<sub>Última atualização: 15/12/2026 · Fontes: Banco Central Europeu (via Frankfurter) e Coinbase</sub>
 <!-- COTACOES:FIM -->
 
 <p align="center">
